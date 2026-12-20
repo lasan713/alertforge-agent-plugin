@@ -1,5 +1,7 @@
 # AlertForge Agent Plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lasan713-alertforge-agent-plugin-77c3157d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lasan713-alertforge-agent-plugin-77c3157d)
+
 The official public integration package for [AlertForge](https://alertforge.ai). It connects compatible AI agents to AlertForge's hosted MCP server for creating coordinated stream branding, animated overlay packs, AI stream alerts, and transparent video assets.
 
 This repository contains only portable plugin metadata and workflow instructions. It does not contain AlertForge application source, customer data, credentials, executable hooks, or install scripts.
